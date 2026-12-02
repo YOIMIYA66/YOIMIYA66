@@ -123,6 +123,18 @@ Invited member of GitHub's **private, invitation-only** advisory network for ope
 > Core contributor (13 commits) to the official Baidu PaddlePaddle AI Studio no-code LLM fine-tuning Skill. Enables natural-language SFT workflows across ERNIE, Qwen, and LLaMA directly inside local AI IDEs (Cursor, Claude Code, Windsurf) with cloud compute dispatch.  
 > <sub>*百度飞桨官方 AI Studio 无代码大模型微调 Skill 核心贡献者（13 次核心提交），支持在 Cursor / Claude Code 等本地 AI IDE 中通过对话一键调度星河社区云端算力完成 ERNIE / Qwen / LLaMA 全流程微调。* &nbsp;·&nbsp; <a href="https://github.com/liuyunlin/cli-trainer">View Repository →</a></sub>
 
+### 🛠️ Selected Open-Source Projects / 原创与二开代表项目
+
+| Project / 项目 | Focus / 简介 | Stack |
+| :--- | :--- | :--- |
+| [**relaypass**](https://github.com/YOIMIYA66/relaypass) | Multi-agent CLI collaboration, bidirectional handoff & mechanical safety gate relay for official CLIs (`codex` / `claude` / `copilot` / `qodercli`).<br><sub>多 Agent 官方 CLI 协作、双向交接与机械安全门禁中继框架</sub> | `Python` · `Zero-Dep` |
+| [**AI-Net-Guard**](https://github.com/YOIMIYA66/AI-Net-Guard) | Zero-resident Windows 11 kernel WFP static firewall & DNS/IPv6/WebRTC leak shield for AI coding agents and TUN proxies.<br><sub>零常驻 Windows 内核级 WFP 静态防线与 DNS/WebRTC 零泄漏护盾</sub> | `PowerShell` · `C# WPF` |
+| [**herdr-kanban**](https://github.com/YOIMIYA66/herdr-kanban) | Pure native GPUI Kanban board and stacked terminal dock for Herdr Desktop (zero network, zero `exec`, EN/ZH).<br><sub>Herdr Desktop 纯原生 GPUI 持久化任务看板与堆叠终端停靠栏</sub> | `JavaScript` · `GPUI` |
+| [**codex-browser-use-fix**](https://github.com/YOIMIYA66/codex-browser-use-fix) | Windows troubleshooting runbook & PowerShell scripts for Codex Desktop bundled `Browser` / `Chrome` / `CUA` plugins.<br><sub>Windows 平台 Codex Desktop 内置浏览器与 Chrome 插件排障手册及修复脚本</sub> | `PowerShell` · `Runbook` |
+| [**qingmo-fanqie-workbench**](https://github.com/YOIMIYA66/qingmo-fanqie-workbench) | Local AI novel writing & serialization workbench with intent-verified scheduling (fork of MuMuAINovel, GPL v3).<br><sub>青墨写作工作台：选题、大纲、创作、精修替换与回读核验（MuMuAINovel 二开）</sub> | `Python` · `FastAPI` · `React` |
+| [**github-copilot-zh**](https://github.com/YOIMIYA66/github-copilot-zh) | Non-invasive in-memory Chinese localization overlay for GitHub Copilot Desktop via allowlist & hand-written dictionary.<br><sub>GitHub Copilot 桌面端非侵入式内存中文汉化层（纯人工词典、零依赖）</sub> | `Node.js` · `CDP` · `WebView2` |
+| [**kiro-windows-autonomy**](https://github.com/YOIMIYA66/kiro-windows-autonomy) | Rule-driven `permissions.yaml` guardrail & Windows/PowerShell steering suite for Kiro IDE with CI regression tests.<br><sub>Kiro IDE 规则驱动权限护栏与 Windows / PowerShell 工程规范套件</sub> | `YAML` · `Python` · `PS` |
+
 ## 🏆 Honors & Awards / 荣誉与奖项
 
 <p align="center"><sub>Selected results in AI, data science, and innovation competitions / 人工智能、数据科学与创新创业赛事代表成绩</sub></p>
