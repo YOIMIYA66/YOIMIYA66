@@ -16,19 +16,19 @@
 </p>
 
 <p>
-  <a href="https://yoimiya66.github.io"><img src="https://img.shields.io/badge/Portfolio-yoimiya66.github.io-0E7490?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="mailto:lyubingrong@foxmail.com"><img src="https://img.shields.io/badge/Email-lyubingrong%40foxmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/%E7%82%B3%E8%8D%A3-%E5%90%95-3a13ab3a2/"><img src="https://img.shields.io/badge/LinkedIn-Lyu%20Bingrong-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://www.kaggle.com/lvbingrong"><img src="https://img.shields.io/badge/Kaggle-lvbingrong-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
-  <a href="https://aistudio.baidu.com/personalcenter/thirdview/4207625"><img src="https://img.shields.io/badge/AI%20Studio-Profile-2932E1?style=flat-square&logo=baidu&logoColor=white" alt="Baidu AI Studio" /></a>
+  <a href="https://yoimiya66.github.io"><img src="assets/badges/portfolio-yoimiya66-github-io.svg" alt="Portfolio" /></a>
+  <a href="mailto:lyubingrong@foxmail.com"><img src="assets/badges/email-lyubingrong-foxmail-com.svg" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/%E7%82%B3%E8%8D%A3-%E5%90%95-3a13ab3a2/"><img src="assets/badges/linkedin-lyu-bingrong.svg" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/lvbingrong"><img src="assets/badges/kaggle-lvbingrong.svg" alt="Kaggle" /></a>
+  <a href="https://aistudio.baidu.com/personalcenter/thirdview/4207625"><img src="assets/badges/ai-studio-profile.svg" alt="Baidu AI Studio" /></a>
 </p>
 
 <p>
-  <img src="https://img.shields.io/badge/%F0%9F%A6%80%20Clawd%20on%20Desk-Maintainer-1F6FEB?style=flat-square" alt="Clawd on Desk maintainer" />
-  <a href="https://github.com/liuyunlin/cli-trainer"><img src="https://img.shields.io/badge/%F0%9F%A4%96%20AI%20Studio%20Skill-Contributor-2932E1?style=flat-square&logo=baidu&logoColor=white" alt="PaddlePaddle AI Studio Skill Contributor" /></a>
-  <img src="https://img.shields.io/badge/%F0%9F%A7%A0%20BAAI-LLM%20Evaluation-0E7490?style=flat-square" alt="BAAI LLM evaluation" />
-  <img src="https://img.shields.io/badge/%F0%9F%8F%86%20Challenge%20Cup-National%201st%20Prize-B7791F?style=flat-square" alt="Challenge Cup national first prize" />
-  <img src="https://img.shields.io/badge/Kaggle-2%C3%97%20Bronze-8B5E3C?style=flat-square&logo=kaggle&logoColor=white" alt="Two Kaggle bronze medals" />
+  <img src="assets/badges/clawd-on-desk-maintainer.svg" alt="Clawd on Desk maintainer" />
+  <a href="https://github.com/liuyunlin/cli-trainer"><img src="assets/badges/ai-studio-skill-contributor.svg" alt="PaddlePaddle AI Studio Skill Contributor" /></a>
+  <img src="assets/badges/baai-llm-evaluation.svg" alt="BAAI LLM evaluation" />
+  <img src="assets/badges/challenge-cup-national-1st-prize.svg" alt="Challenge Cup national first prize" />
+  <img src="assets/badges/kaggle-2-bronze.svg" alt="Two Kaggle bronze medals" />
 </p>
 
 </div>
@@ -42,7 +42,7 @@
 
 ## 🏛️ GitHub Maintainer Advisory Network / GitHub 维护者顾问网络
 
-<p align="center"><img src="https://img.shields.io/badge/GitHub%20Maintainer%20Advisory%20Network-Member-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub Maintainer Advisory Network member" /></p>
+<p align="center"><img src="assets/badges/github-maintainer-advisory-network-member.svg" alt="GitHub Maintainer Advisory Network member" /></p>
 
 Invited member of GitHub's **private, invitation-only** advisory network for open-source maintainers — selected by GitHub's open source team on Clawd on Desk's community activity and impact, as one of its most active maintainers. Members preview upcoming GitHub tooling and give feedback directly to the teams building it, for a one-year term.
 *受邀成为 GitHub 官方**私有、仅限邀请**的开源维护者顾问网络（Maintainer Advisory Network）成员——GitHub 开源团队基于 Clawd on Desk 的社区活跃度与影响力，将我选为其最活跃的维护者之一。任期为一年，可提前体验 GitHub 新工具并直接向开发团队反馈维护者需求。*
@@ -100,10 +100,10 @@ Invited member of GitHub's **private, invitation-only** advisory network for ope
 </p>
 
 <p>
-  <a href="https://github.com/rullerzhou-afk/clawd-on-desk/stargazers"><img src="https://img.shields.io/github/stars/rullerzhou-afk/clawd-on-desk?style=flat-square&logo=github&color=F7C948&labelColor=4B5563&label=Stars" alt="GitHub stars" /></a>
-  <a href="https://github.com/rullerzhou-afk/clawd-on-desk/network/members"><img src="https://img.shields.io/github/forks/rullerzhou-afk/clawd-on-desk?style=flat-square&logo=github&color=58A6FF&labelColor=4B5563&label=Forks" alt="GitHub forks" /></a>
-  <img src="https://img.shields.io/badge/JavaScript%20%2B%20Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="JavaScript and Electron" />
-  <img src="https://img.shields.io/badge/Role-Maintainer-7C3AED?style=flat-square" alt="Maintainer" />
+  <a href="https://github.com/rullerzhou-afk/clawd-on-desk/stargazers"><img src="https://flat.badgen.net/github/stars/rullerzhou-afk/clawd-on-desk?label=Stars&color=F7C948&labelColor=4B5563&icon=github" alt="GitHub stars" /></a>
+  <a href="https://github.com/rullerzhou-afk/clawd-on-desk/network/members"><img src="https://flat.badgen.net/github/forks/rullerzhou-afk/clawd-on-desk?label=Forks&color=58A6FF&labelColor=4B5563&icon=github" alt="GitHub forks" /></a>
+  <img src="assets/badges/javascript-electron.svg" alt="JavaScript and Electron" />
+  <img src="assets/badges/role-maintainer.svg" alt="Maintainer" />
 </p>
 
 </div>
@@ -156,42 +156,42 @@ Invited member of GitHub's **private, invitation-only** advisory network for ope
 
 <p>
   <strong>Languages / 编程语言</strong><br />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+  <img src="assets/badges/python.svg" alt="Python" />
+  <img src="assets/badges/javascript.svg" alt="JavaScript" />
+  <img src="assets/badges/badge-3595bcbc.svg" alt="C++" />
+  <img src="assets/badges/bash.svg" alt="Bash" />
 </p>
 
 <p>
   <strong>AI, ML & Data / 人工智能与数据</strong><br />
-  <img src="https://img.shields.io/badge/PaddlePaddle-2932E1?style=flat-square&logo=baidu&logoColor=white" alt="PaddlePaddle" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
-  <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
-  <img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-FFD21E?style=flat-square" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
-  <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="assets/badges/paddlepaddle.svg" alt="PaddlePaddle" />
+  <img src="assets/badges/pytorch.svg" alt="PyTorch" />
+  <img src="assets/badges/tensorflow.svg" alt="TensorFlow" />
+  <img src="assets/badges/scikit-learn.svg" alt="scikit-learn" />
+  <img src="assets/badges/opencv.svg" alt="OpenCV" />
+  <img src="assets/badges/hugging-face.svg" alt="Hugging Face" />
+  <img src="assets/badges/numpy.svg" alt="NumPy" />
+  <img src="assets/badges/pandas.svg" alt="pandas" />
+  <img src="assets/badges/jupyter.svg" alt="Jupyter" />
 </p>
 
 <p>
   <strong>Application Engineering / 应用工程</strong><br />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
+  <img src="assets/badges/node-js.svg" alt="Node.js" />
+  <img src="assets/badges/electron.svg" alt="Electron" />
+  <img src="assets/badges/docker.svg" alt="Docker" />
+  <img src="assets/badges/git.svg" alt="Git" />
+  <img src="assets/badges/github-actions.svg" alt="GitHub Actions" />
 </p>
 
 <p>
   <strong>LLM & Agent Ecosystem / 大模型与智能体生态</strong><br />
-  <a href="https://github.com/liuyunlin/cli-trainer"><img src="https://img.shields.io/badge/AI%20Studio%20Skills-2932E1?style=flat-square&logo=baidu&logoColor=white" alt="AI Studio Skills" /></a>
-  <img src="https://img.shields.io/badge/ChatGPT%20%2F%20Codex-10A37F?style=flat-square&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU%2BT3BlbkFJPC90aXRsZT48cGF0aCBkPSJNMjIuMjgxOSA5LjgyMTFhNS45ODQ3IDUuOTg0NyAwIDAgMC0uNTE1Ny00LjkxMDggNi4wNDYyIDYuMDQ2MiAwIDAgMC02LjUwOTgtMi45QTYuMDY1MSA2LjA2NTEgMCAwIDAgNC45ODA3IDQuMTgxOGE1Ljk4NDcgNS45ODQ3IDAgMCAwLTMuOTk3NyAyLjkgNi4wNDYyIDYuMDQ2MiAwIDAgMCAuNzQyNyA3LjA5NjYgNS45OCA1Ljk4IDAgMCAwIC41MTEgNC45MTA3IDYuMDUxIDYuMDUxIDAgMCAwIDYuNTE0NiAyLjkwMDFBNS45ODQ3IDUuOTg0NyAwIDAgMCAxMy4yNTk5IDI0YTYuMDU1NyA2LjA1NTcgMCAwIDAgNS43NzE4LTQuMjA1OCA1Ljk4OTQgNS45ODk0IDAgMCAwIDMuOTk3Ny0yLjkwMDEgNi4wNTU3IDYuMDU1NyAwIDAgMC0uNzQ3NS03LjA3Mjl6bS05LjAyMiAxMi42MDgxYTQuNDc1NSA0LjQ3NTUgMCAwIDEtMi44NzY0LTEuMDQwOGwuMTQxOS0uMDgwNCA0Ljc3ODMtMi43NTgyYS43OTQ4Ljc5NDggMCAwIDAgLjM5MjctLjY4MTN2LTYuNzM2OWwyLjAyIDEuMTY4NmEuMDcxLjA3MSAwIDAgMSAuMDM4LjA1MnY1LjU4MjZhNC41MDQgNC41MDQgMCAwIDEtNC40OTQ1IDQuNDk0NHptLTkuNjYwNy00LjEyNTRhNC40NzA4IDQuNDcwOCAwIDAgMS0uNTM0Ni0zLjAxMzdsLjE0Mi4wODUyIDQuNzgzIDIuNzU4MmEuNzcxMi43NzEyIDAgMCAwIC43ODA2IDBsNS44NDI4LTMuMzY4NXYyLjMzMjRhLjA4MDQuMDgwNCAwIDAgMS0uMDMzMi4wNjE1TDkuNzQgMTkuOTUwMmE0LjQ5OTIgNC40OTkyIDAgMCAxLTYuMTQwOC0xLjY0NjR6TTIuMzQwOCA3Ljg5NTZhNC40ODUgNC40ODUgMCAwIDEgMi4zNjU1LTEuOTcyOFYxMS42YS43NjY0Ljc2NjQgMCAwIDAgLjM4NzkuNjc2NWw1LjgxNDQgMy4zNTQzLTIuMDIwMSAxLjE2ODVhLjA3NTcuMDc1NyAwIDAgMS0uMDcxIDBsLTQuODMwMy0yLjc4NjVBNC41MDQgNC41MDQgMCAwIDEgMi4zNDA4IDcuODcyem0xNi41OTYzIDMuODU1OEwxMy4xMDM4IDguMzY0IDE1LjExOTIgNy4yYS4wNzU3LjA3NTcgMCAwIDEgLjA3MSAwbDQuODMwMyAyLjc5MTNhNC40OTQ0IDQuNDk0NCAwIDAgMS0uNjc2NSA4LjEwNDJ2LTUuNjc3MmEuNzkuNzkgMCAwIDAtLjQwNy0uNjY3em0yLjAxMDctMy4wMjMxbC0uMTQyLS4wODUyLTQuNzczNS0yLjc4MThhLjc3NTkuNzc1OSAwIDAgMC0uNzg1NCAwTDkuNDA5IDkuMjI5N1Y2Ljg5NzRhLjA2NjIuMDY2MiAwIDAgMSAuMDI4NC0uMDYxNWw0LjgzMDMtMi43ODY2YTQuNDk5MiA0LjQ5OTIgMCAwIDEgNi42ODAyIDQuNjZ6TTguMzA2NSAxMi44NjNsLTIuMDItMS4xNjM4YS4wODA0LjA4MDQgMCAwIDEtLjAzOC0uMDU2N1Y2LjA3NDJhNC40OTkyIDQuNDk5MiAwIDAgMSA3LjM3NTctMy40NTM3bC0uMTQyLjA4MDVMOC43MDQgNS40NTlhLjc5NDguNzk0OCAwIDAgMC0uMzkyNy42ODEzem0xLjA5NzYtMi4zNjU0bDIuNjAyLTEuNDk5OCAyLjYwNjkgMS40OTk4djIuOTk5NGwtMi41OTc0IDEuNDk5Ny0yLjYwNjctMS40OTk3WiIvPjwvc3ZnPg%3D%3D&logoColor=white" alt="ChatGPT and Codex" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini" />
-  <img src="https://img.shields.io/badge/DeepSeek-4D6BFE?style=flat-square&logo=deepseek&logoColor=white" alt="DeepSeek" />
-  <img src="https://img.shields.io/badge/Agent%20Hooks%20%26%20Tooling-0E7490?style=flat-square&logo=robotframework&logoColor=white" alt="Agent hooks and tooling" />
+  <a href="https://github.com/liuyunlin/cli-trainer"><img src="assets/badges/ai-studio-skills.svg" alt="AI Studio Skills" /></a>
+  <img src="assets/badges/chatgpt-codex.svg" alt="ChatGPT and Codex" />
+  <img src="assets/badges/claude.svg" alt="Claude" />
+  <img src="assets/badges/gemini.svg" alt="Gemini" />
+  <img src="assets/badges/deepseek.svg" alt="DeepSeek" />
+  <img src="assets/badges/agent-hooks-tooling.svg" alt="Agent hooks and tooling" />
 </p>
 
 </div>
