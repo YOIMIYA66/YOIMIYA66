@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="420" viewBox="0 0 360 420" role="img" aria-labelledby="title desc">
+  <title id="title">relaypass Execution Loop (Mobile)</title>
+  <desc id="desc">Vertical workflow: Task and scope, Worker CLI with human clarification session resume, Mechanical Gates with optional verify and review plus auto-fix or safe revert, and Verified Result.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#8B949E" />
+    </marker>
+    <marker id="arrow-amber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#D29922" />
+    </marker>
+    <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 1 1.5 L 8.5 5 L 1 8.5 z" fill="#A371F7" />
+    </marker>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="359" height="419" rx="12" fill="#0D1117" stroke="#30363D" />
+  <text x="16" y="25" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" letter-spacing="0.6" fill="#8B949E">RELAYPASS LOOP · 11 CLIS · ZERO DEPS</text>
+
+  <!-- Node 1: Task & Scope -->
+  <rect x="16" y="38" width="328" height="52" rx="9" fill="#161B22" stroke="#30363D" />
+  <rect x="16" y="38" width="4.5" height="52" rx="2.25" fill="#58A6FF" />
+  <text x="34" y="61" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#E6EDF3">Task &amp; Scope</text>
+  <text x="34" y="79" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" fill="#8B949E">--allow · --worktree</text>
+
+  <!-- Main Arrow 1 -> 2 -->
+  <line x1="40" y1="90" x2="40" y2="108" stroke="#8B949E" stroke-width="1.6" marker-end="url(#arrow)" />
+
+  <!-- Node 2: Worker CLI -->
+  <rect x="16" y="112" width="328" height="52" rx="9" fill="#161B22" stroke="#388BFD" stroke-width="1.3" />
+  <rect x="16" y="112" width="4.5" height="52" rx="2.25" fill="#58A6FF" />
+  <text x="34" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#58A6FF">Worker CLI</text>
+  <text x="34" y="153" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Native agent session</text>
+
+  <!-- Main Arrow 2 -> 3 -->
+  <line x1="40" y1="164" x2="40" y2="228" stroke="#8B949E" stroke-width="1.6" marker-end="url(#arrow)" />
+
+  <!-- Branch 1: Human Clarification -->
+  <line x1="152" y1="164" x2="152" y2="182" stroke="#D29922" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arrow-amber)" />
+  <line x1="214" y1="185" x2="214" y2="167" stroke="#D29922" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arrow-amber)" />
+  <text x="144" y="177" text-anchor="end" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" fill="#E3B341">NEED_INPUT</text>
+  <text x="222" y="177" text-anchor="start" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" fill="#E3B341">reply / resume</text>
+  <rect x="64" y="185" width="280" height="34" rx="17" fill="#2A2008" stroke="#9E6A03" />
+  <text x="204" y="206" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#F2CC60">Human Clarification · Same Session</text>
+
+  <!-- Node 3: Mechanical Gates -->
+  <rect x="16" y="232" width="328" height="52" rx="9" fill="#161B22" stroke="#8957E5" stroke-width="1.3" />
+  <rect x="16" y="232" width="4.5" height="52" rx="2.25" fill="#A371F7" />
+  <text x="34" y="255" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#D2A8FF">Mechanical Gates</text>
+  <text x="34" y="273" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Diff · opt. Verify &amp; Review</text>
+
+  <!-- Main Arrow 3 -> 4 -->
+  <line x1="40" y1="284" x2="40" y2="348" stroke="#8B949E" stroke-width="1.6" marker-end="url(#arrow)" />
+
+  <!-- Branch 2: Auto-Fix or Safe Revert -->
+  <line x1="152" y1="284" x2="152" y2="302" stroke="#A371F7" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#arrow-purple)" />
+  <text x="160" y="297" text-anchor="start" font-family="'SFMono-Regular', Consolas, monospace" font-size="9.5" font-weight="600" fill="#D2A8FF">gate or review fail</text>
+  <rect x="64" y="305" width="280" height="34" rx="17" fill="#211635" stroke="#8957E5" />
+  <text x="204" y="326" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#D2A8FF">Auto-Fix Retry · or Safe Revert</text>
+
+  <!-- Node 4: Verified Result -->
+  <rect x="16" y="352" width="328" height="52" rx="9" fill="#161B22" stroke="#238636" stroke-width="1.3" />
+  <rect x="16" y="352" width="4.5" height="52" rx="2.25" fill="#3FB950" />
+  <text x="34" y="375" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#3FB950">Verified Result</text>
+  <text x="34" y="393" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#8B949E">Patch &amp; audit trail</text>
+</svg>

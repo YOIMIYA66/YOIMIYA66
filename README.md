@@ -50,7 +50,7 @@
 
 **Selected Engineering Highlights**
 
-- **Rendering & Performance Engineering** ([PR #1256](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1256) · [PR #968](https://github.com/rullerzhou-afk/clawd-on-desk/pull/968) · [PR #1036](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1036)) — Optimized a 372-cell annual activity grid via `WeakMap`-keyed `Intl` formatter caching, a single delegated grid listener replacing 365 per-cell closures, in-place incremental DOM patching, `260ms` scroll-quiet deferral, and `contain: layout style paint` compositor isolation, backed by Electron offscreen layout tests; unified form, tab, and segmented controls.
+- **Rendering & Performance Engineering** ([PR #1256](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1256) · [PR #968](https://github.com/rullerzhou-afk/clawd-on-desk/pull/968) · [PR #1036](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1036)) — Eliminated full-grid rebuilds on the 372-cell annual activity view via delegated events, in-place incremental DOM patching, formatter caching, and scroll-aware rendering (backed by Electron offscreen layout tests); unified shared form, tab, and segmented controls.
 - **Settings Subpage Lifecycle & Stale-Response Guard** ([PR #1043](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1043) · [`a86f96e`](https://github.com/rullerzhou-afk/clawd-on-desk/commit/a86f96e6f4c44beb3c47b219aaee1c1b2ac6cd0c)) — Designed a shared subpage lifecycle preserving keyboard focus and scroll position across partial renders, blocked stale async recap responses from overwriting newer selections, and added browser regression tests. Selected by [XERJ Corpus Hub](https://hub.xerj.org/contributors/YOIMIYA66) as a reference implementation for AI coding agents.
 - **Native Windows Process Ancestry & Backoff Hardening** ([PR #1440](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1440) · [PR #1438](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1438) · [PR #1442](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1442)) — Replaced full-machine WMI process enumeration with a bounded native Win32/NT ancestry walk and budget-keyed failure backoff in the Windows hook snapshot path.
 
@@ -61,16 +61,19 @@ Vendor-neutral multi-CLI delegation, bidirectional session handoff, and mechanic
 <p align="center">
   <a href="https://github.com/YOIMIYA66/relaypass/blob/main/docs/assets/workflow-light.svg" title="View full architecture diagram">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/relaypass_flow_dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/relaypass_flow_light.svg">
-      <img src="./assets/relaypass_flow_light.svg" alt="relaypass simplified execution loop" width="92%" />
+      <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="./assets/relaypass_flow_mobile_dark.svg">
+      <source media="(max-width: 480px) and (prefers-color-scheme: light)" srcset="./assets/relaypass_flow_mobile_light.svg">
+      <source media="(max-width: 480px)" srcset="./assets/relaypass_flow_mobile_light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/relaypass_flow_dark.svg?v=2">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/relaypass_flow_light.svg?v=2">
+      <img src="./assets/relaypass_flow_light.svg?v=2" alt="relaypass simplified execution loop" width="92%" />
     </picture>
   </a>
 </p>
 
 - **True Multi-Turn Session Resume** — Agents pause with `NEED_INPUT` and resume the exact native backend session without reverse proxies or token scraping.
 - **Mechanical Safety Gates & Safe Revert** — Enforces `--allow`/`--deny` scopes, `HEAD` immutability, SHA-256 audit-log invariance, detached `--worktree` isolation, and job-scoped `revert` preserving unrelated WIP.
-- **Composable Flows & Full-Spec MCP** — Declarative TOML DAGs, bounded concurrency, a 15-tool stdio MCP server, and reproducible live-session E2E conformance tests.
+- **Composable Flows & Full-Spec MCP** — Declarative TOML DAGs, bounded concurrency, a 15-tool stdio MCP server with flow checkpoints, and reproducible live-session E2E conformance tests.
 
 ## Open Source Impact
 

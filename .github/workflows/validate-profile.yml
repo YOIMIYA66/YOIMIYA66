@@ -28,7 +28,11 @@ jobs:
           python-version: "3.12"
       - name: Run validator self-test
         run: python -B -X utf8 scripts/validate_profile.py --self-test
-      - name: Validate README parity, SVGs, and local assets
+      - name: Validate L1/L2 README parity, SVGs, local assets, and arithmetic
         run: python -B -X utf8 scripts/validate_profile.py
+      - name: Check L3 upstream project and PR counts
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -B -X utf8 scripts/validate_profile.py --check-upstream --link-timeout 10
       - name: Check external HTTPS links
         run: python -B -X utf8 scripts/validate_profile.py --check-links --link-timeout 10
