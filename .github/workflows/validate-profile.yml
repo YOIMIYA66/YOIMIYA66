@@ -1,0 +1,34 @@
+name: validate profile
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  schedule:
+    # Daily check at 03:17 UTC (offset from the top of the hour)
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-profile-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - name: Run validator self-test
+        run: python -B -X utf8 scripts/validate_profile.py --self-test
+      - name: Validate README parity, SVGs, and local assets
+        run: python -B -X utf8 scripts/validate_profile.py
+      - name: Check external HTTPS links
+        run: python -B -X utf8 scripts/validate_profile.py --check-links --link-timeout 10

@@ -70,7 +70,7 @@ Vendor-neutral multi-CLI delegation, bidirectional session handoff, and mechanic
 
 - **True Multi-Turn Session Resume** — Agents pause with `NEED_INPUT` and resume the exact native backend session without reverse proxies or token scraping.
 - **Mechanical Safety Gates & Safe Revert** — Enforces `--allow`/`--deny` scopes, `HEAD` immutability, SHA-256 audit-log invariance, detached `--worktree` isolation, and job-scoped `revert` preserving unrelated WIP.
-- **Composable Flows & Full-Spec MCP** — Declarative TOML DAGs, bounded concurrency, a 14-tool stdio MCP server, and reproducible live-session E2E conformance tests.
+- **Composable Flows & Full-Spec MCP** — Declarative TOML DAGs, bounded concurrency, a 15-tool stdio MCP server, and reproducible live-session E2E conformance tests.
 
 ## Open Source Impact
 
