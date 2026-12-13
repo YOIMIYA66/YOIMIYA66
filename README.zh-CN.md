@@ -3,18 +3,18 @@
 # Lyu Bingrong · 吕炳荣
 
 <picture>
-  <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="./assets/hero_tagline_mobile_dark.svg">
-  <source media="(max-width: 480px)" srcset="./assets/hero_tagline_mobile_light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero_tagline_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero_tagline_light.svg">
-  <img src="./assets/hero_tagline_light.svg" alt="AI Evaluation · Agent Infrastructure · Open Source" />
+  <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="./assets/hero_tagline_mobile_dark.svg?v=2">
+  <source media="(max-width: 480px)" srcset="./assets/hero_tagline_mobile_light.svg?v=2">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero_tagline_dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero_tagline_light.svg?v=2">
+  <img src="./assets/hero_tagline_light.svg?v=2" alt="AI Evaluation · Agent Infrastructure · Open Source" />
 </picture>
 
 <p><a href="./README.md">English</a> · <strong>简体中文</strong></p>
 
 <p>
   中北大学软件工程专业毕业，聚焦 <strong>大模型评测</strong>、<strong>智能体基础设施</strong> 与 <strong>开源工程</strong>。<br />
-  <a href="https://github.com/rullerzhou-afk/clawd-on-desk">Clawd on Desk</a> 维护者、<a href="https://github.com/YOIMIYA66/relaypass">relaypass</a> 作者，曾任 <strong>北京智源人工智能研究院（BAAI）</strong> 智能评测实习生。
+  <strong>Clawd on Desk</strong> 维护者、<strong>relaypass</strong> 作者，曾任 <strong>北京智源人工智能研究院（BAAI）</strong> 智能评测实习生。
 </p>
 
 <p>
@@ -28,7 +28,7 @@
 
 ## 代表作品
 
-### [Clawd on Desk](https://github.com/rullerzhou-afk/clawd-on-desk) · 开源维护者
+### Clawd on Desk · 开源维护者
 
 <div align="center">
 
@@ -62,9 +62,9 @@
 - **Windows 原生进程祖先遍历与退避加固**（[PR #1440](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1440) · [PR #1438](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1438) · [PR #1442](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1442)）— 以有界的原生 Win32/NT 进程祖先链查询替代全机 WMI 枚举，并为 Windows Hook 快照路径引入按预算键隔离的失败退避机制。
 - **统一设置组件体系与年度足迹性能优化**（[PR #968](https://github.com/rullerzhou-afk/clawd-on-desk/pull/968) · [PR #1036](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1036) · [PR #1256](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1256)）— 统一表单、标签页与分段选择等核心设置控件，并落地年度足迹（Recap Year）子页的 5 层无损性能优化。
 
-### [relaypass](https://github.com/YOIMIYA66/relaypass) · 作者
+### relaypass · 作者
 
-中立的多 CLI 智能体委派、双向会话交接与机械安全门禁框架，统一调度 **11 款官方编程 CLI**（`claude`、`codex`、`copilot`、`cursor`、`gemini`、`qoder` 等），基于纯 Python 3.11+ 标准库、零第三方依赖（[PyPI](https://pypi.org/project/relaypass/) · [验收基准报告](https://github.com/YOIMIYA66/relaypass/blob/main/ACCEPTANCE.md) · [安全回滚文档](https://github.com/YOIMIYA66/relaypass/blob/main/ROLLBACK.md)）。
+中立的多 CLI 智能体委派、双向会话交接与机械安全门禁框架，统一调度 **11 款官方编程 CLI**（`claude`、`codex`、`copilot`、`cursor`、`gemini`、`qoder` 等），基于纯 Python 3.11+ 标准库、零第三方依赖（[GitHub](https://github.com/YOIMIYA66/relaypass) · [PyPI](https://pypi.org/project/relaypass/) · [验收基准报告](https://github.com/YOIMIYA66/relaypass/blob/main/ACCEPTANCE.md) · [安全回滚文档](https://github.com/YOIMIYA66/relaypass/blob/main/ROLLBACK.md)）。
 
 <p align="center">
   <a href="https://github.com/YOIMIYA66/relaypass">
@@ -104,7 +104,7 @@
 - **主观评测基准设计** — 参与大模型主观评测方法论研讨、多维度打分标准、评测流程与标准测试用例建设。
 
 ### 百度飞桨领航团 · 中北大学
-**领航团团长 & 开发者生态贡献者** &nbsp;·&nbsp; `2023.09 – 至今` &nbsp;·&nbsp; [AI Studio 主页](https://aistudio.baidu.com/personalcenter/thirdview/4207625)
+**领航团团长**（`2023.09 – 2026.06`）& **开发者生态贡献者** &nbsp;·&nbsp; [AI Studio 主页](https://aistudio.baidu.com/personalcenter/thirdview/4207625)
 
 - 主导高校开源深度学习社群建设，围绕计算机视觉与大模型工程组织多场实操 Workshop，覆盖数百名学生开发者。
 - 深度参与百度飞桨 AI Studio 官方无代码微调 Skill [`cli-trainer`](https://github.com/liuyunlin/cli-trainer) 研发，支持在 `Cursor`、`Claude Code`、`Windsurf` 中对话调度云端微调。
