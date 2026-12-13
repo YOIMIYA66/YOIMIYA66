@@ -90,7 +90,7 @@ Vendor-neutral multi-CLI delegation, bidirectional session handoff, and mechanic
 | Repository | Role | My Contributions |
 | :--- | :--- | :--- |
 | [**rullerzhou-afk/clawd-on-desk**](https://github.com/rullerzhou-afk/clawd-on-desk) | Maintainer | [**74 merged PRs**](https://github.com/rullerzhou-afk/clawd-on-desk/pulls?q=is%3Apr+author%3AYOIMIYA66+is%3Amerged) — settings architecture, multi-agent hooks, Windows native reliability, CI & release engineering |
-| [**liuyunlin/cli-trainer**](https://github.com/liuyunlin/cli-trainer) | Core Contributor | [**13 commits · 3 PRs**](https://github.com/liuyunlin/cli-trainer/commits?author=YOIMIYA66) — official Baidu AI Studio no-code LLM fine-tuning Skill (upload checks, live log streaming, token guardrails) |
+| [**liuyunlin/cli-trainer**](https://github.com/liuyunlin/cli-trainer) | Core&nbsp;Contributor | [**13 commits · 3 PRs**](https://github.com/liuyunlin/cli-trainer/commits?author=YOIMIYA66) — official Baidu AI Studio no-code LLM fine-tuning Skill (upload checks, live log streaming, token guardrails) |
 | [**XTLS/Xray-core**](https://github.com/XTLS/Xray-core) | Contributor | [**PR #7325**](https://github.com/XTLS/Xray-core/pull/7325) — ignored Windows TUN IPv6 DNS setup error when neither gateway nor auto-route has an IPv6 entry |
 | [**2dust/v2rayN**](https://github.com/2dust/v2rayN) | Contributor | [**PR #10519**](https://github.com/2dust/v2rayN/pull/10519) — added `AUTO` option and non-IP NDIS interface filtering for `BindInterface` |
 

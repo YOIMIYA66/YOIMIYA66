@@ -89,10 +89,10 @@
 
 | 仓库 | 角色 | 个人实际贡献 |
 | :--- | :--- | :--- |
-| [**rullerzhou-afk/clawd-on-desk**](https://github.com/rullerzhou-afk/clawd-on-desk) | 维护者 | [**74 个已合并 PR**](https://github.com/rullerzhou-afk/clawd-on-desk/pulls?q=is%3Apr+author%3AYOIMIYA66+is%3Amerged) — 设置架构、多 Agent Hook、Windows 原生稳定性与发版工程 |
-| [**liuyunlin/cli-trainer**](https://github.com/liuyunlin/cli-trainer) | 核心贡献者 | [**13 次提交 · 3 个 PR**](https://github.com/liuyunlin/cli-trainer/commits?author=YOIMIYA66) — 百度飞桨 AI Studio 官方无代码大模型微调 Skill（上传校验、日志流式导出、凭据安全护栏） |
-| [**XTLS/Xray-core**](https://github.com/XTLS/Xray-core) | 贡献者 | [**PR #7325**](https://github.com/XTLS/Xray-core/pull/7325) — 修复 Windows 下无 IPv6 网关或路由时 TUN 入站 IPv6 DNS 初始化报错 |
-| [**2dust/v2rayN**](https://github.com/2dust/v2rayN) | 贡献者 | [**PR #10519**](https://github.com/2dust/v2rayN/pull/10519) — 为 `BindInterface` 新增 `AUTO` 选项并过滤非 IP NDIS 网络接口 |
+| [**rullerzhou-afk/clawd-on-desk**](https://github.com/rullerzhou-afk/clawd-on-desk) | 维&#8288;护&#8288;者 | [**74 个已合并 PR**](https://github.com/rullerzhou-afk/clawd-on-desk/pulls?q=is%3Apr+author%3AYOIMIYA66+is%3Amerged) — 设置架构、多 Agent Hook、Windows 原生稳定性与发版工程 |
+| [**liuyunlin/cli-trainer**](https://github.com/liuyunlin/cli-trainer) | 核&#8288;心&#8288;贡&#8288;献&#8288;者 | [**13 次提交 · 3 个 PR**](https://github.com/liuyunlin/cli-trainer/commits?author=YOIMIYA66) — 百度飞桨 AI Studio 官方无代码大模型微调 Skill（上传校验、日志流式导出、凭据安全护栏） |
+| [**XTLS/Xray-core**](https://github.com/XTLS/Xray-core) | 贡&#8288;献&#8288;者 | [**PR #7325**](https://github.com/XTLS/Xray-core/pull/7325) — 修复 Windows 下无 IPv6 网关或路由时 TUN 入站 IPv6 DNS 初始化报错 |
+| [**2dust/v2rayN**](https://github.com/2dust/v2rayN) | 贡&#8288;献&#8288;者 | [**PR #10519**](https://github.com/2dust/v2rayN/pull/10519) — 为 `BindInterface` 新增 `AUTO` 选项并过滤非 IP NDIS 网络接口 |
 
 ## 评测与经历
 
