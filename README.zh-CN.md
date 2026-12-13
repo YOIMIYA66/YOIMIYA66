@@ -50,7 +50,7 @@
 
 **精选工程实现**
 
-- **渲染与性能工程**（[PR #1256](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1256) · [PR #968](https://github.com/rullerzhou-afk/clawd-on-desk/pull/968) · [PR #1036](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1036)）— 对 372 格年度活跃网格实施 5 层无损优化：基于 `WeakMap` 缓存 `Intl` 格式化器、用单事件委托替代 365 个单元格闭包、原位增量 DOM 更新、滚动静默 `260ms` 延迟刷新及 `contain: layout style paint` 合成层隔离，并配套真实 Electron 离屏布局回归测试；同时统一表单、标签页与分段选择控件。
+- **渲染与性能工程**（[PR #1256](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1256) · [PR #968](https://github.com/rullerzhou-afk/clawd-on-desk/pull/968) · [PR #1036](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1036)）— 通过事件委托、原位增量 DOM 更新、格式化器缓存与滚动感知渲染消除 372 格年度活跃网格的整表重建（配套 Electron 离屏布局回归测试）；同时统一表单、标签页与分段选择控件。
 - **设置子页生命周期与过期响应防护**（[PR #1043](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1043) · [`a86f96e`](https://github.com/rullerzhou-afk/clawd-on-desk/commit/a86f96e6f4c44beb3c47b219aaee1c1b2ac6cd0c)）— 设计统一的设置子页生命周期，在局部渲染时保持键盘焦点与滚动位置，拦截过期异步响应覆盖最新周期选择，并补齐浏览器回归测试；入选 [XERJ Corpus Hub](https://hub.xerj.org/contributors/YOIMIYA66) 智能体参考语料。
 - **Windows 原生进程祖先遍历与退避加固**（[PR #1440](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1440) · [PR #1438](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1438) · [PR #1442](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1442)）— 以有界的原生 Win32/NT 进程祖先链查询替代全机 WMI 枚举，并为 Windows Hook 快照路径引入按预算键隔离的失败退避机制。
 
@@ -61,16 +61,19 @@
 <p align="center">
   <a href="https://github.com/YOIMIYA66/relaypass/blob/main/docs/assets/workflow-zh-light.svg" title="查看完整技术架构图">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/relaypass_flow_zh_dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/relaypass_flow_zh_light.svg">
-      <img src="./assets/relaypass_flow_zh_light.svg" alt="relaypass 简化协作闭环示意图" width="92%" />
+      <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="./assets/relaypass_flow_mobile_zh_dark.svg">
+      <source media="(max-width: 480px) and (prefers-color-scheme: light)" srcset="./assets/relaypass_flow_mobile_zh_light.svg">
+      <source media="(max-width: 480px)" srcset="./assets/relaypass_flow_mobile_zh_light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/relaypass_flow_zh_dark.svg?v=2">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/relaypass_flow_zh_light.svg?v=2">
+      <img src="./assets/relaypass_flow_zh_light.svg?v=2" alt="relaypass 简化协作闭环示意图" width="92%" />
     </picture>
   </a>
 </p>
 
 - **原生多轮会话恢复** — Agent 在需要澄清时通过 `NEED_INPUT` 暂停，收到回复后直接恢复原后端会话，无反代、无抓包、不丢上下文。
 - **机械安全门禁与精准回滚** — 强制执行 `--allow`/`--deny` 编辑白名单、默认禁止改动 `HEAD`、审计日志 SHA-256 校验、独立 `--worktree` 隔离，以及保留无关工作区改动的按任务粒度 `revert`。
-- **可组合工作流与完整 MCP** — 声明式 TOML DAG 编排、有界并发、14 工具 stdio MCP Server，以及带真实会话恢复验证的端到端验收测试。
+- **可组合工作流与完整 MCP** — 声明式 TOML DAG 编排、有界并发、15 工具 stdio MCP Server 与工作流检查点，以及带真实会话恢复验证的端到端验收测试。
 
 ## 开源影响力
 
