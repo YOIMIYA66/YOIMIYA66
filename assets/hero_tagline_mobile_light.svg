@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="360" height="40" viewBox="0 0 360 40" role="img" aria-labelledby="title">
-  <title id="title">AI Evaluation · Agent Infrastructure / Open Source · Clawd &amp; relaypass</title>
+  <title id="title">AI Evaluation · Agent Infrastructure / Agent Tooling · LLM Reliability</title>
   <style>
     .t { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; font-size: 15px; font-weight: 500; fill: #0969DA; }
   </style>
@@ -10,6 +10,6 @@
   </g>
   <g opacity="0">
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.56;0.94;1" dur="8s" repeatCount="indefinite" />
-    <text class="t" x="180" y="25" text-anchor="middle">Open Source · Clawd &amp; relaypass</text>
+    <text class="t" x="180" y="25" text-anchor="middle">Agent Tooling · LLM Reliability</text>
   </g>
 </svg>

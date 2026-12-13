@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="44" viewBox="0 0 720 44" role="img" aria-labelledby="title">
-  <title id="title">AI Evaluation · Agent Infrastructure · Open Source / Maintainer @ Clawd on Desk · Creator of relaypass</title>
+  <title id="title">AI Evaluation · Agent Infrastructure · Open Source / Reliable tools for AI agents · Rigorous LLM evaluation</title>
   <style>
     .t { font-family: 'Fira Code', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace; font-size: 20px; font-weight: 500; fill: #58A6FF; }
   </style>
@@ -10,6 +10,6 @@
   </g>
   <g opacity="0">
     <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5;0.56;0.94;1" dur="8s" repeatCount="indefinite" />
-    <text class="t" x="360" y="28" text-anchor="middle">Maintainer @ Clawd on Desk · Creator of relaypass</text>
+    <text class="t" x="360" y="28" text-anchor="middle">Reliable tools for AI agents · Rigorous LLM evaluation</text>
   </g>
 </svg>
