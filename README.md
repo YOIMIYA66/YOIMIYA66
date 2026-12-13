@@ -3,18 +3,18 @@
 # Lyu Bingrong · 吕炳荣
 
 <picture>
-  <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="./assets/hero_tagline_mobile_dark.svg">
-  <source media="(max-width: 480px)" srcset="./assets/hero_tagline_mobile_light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero_tagline_dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero_tagline_light.svg">
-  <img src="./assets/hero_tagline_light.svg" alt="AI Evaluation · Agent Infrastructure · Open Source" />
+  <source media="(max-width: 480px) and (prefers-color-scheme: dark)" srcset="./assets/hero_tagline_mobile_dark.svg?v=2">
+  <source media="(max-width: 480px)" srcset="./assets/hero_tagline_mobile_light.svg?v=2">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero_tagline_dark.svg?v=2">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero_tagline_light.svg?v=2">
+  <img src="./assets/hero_tagline_light.svg?v=2" alt="AI Evaluation · Agent Infrastructure · Open Source" />
 </picture>
 
 <p><strong>English</strong> · <a href="./README.zh-CN.md">简体中文</a></p>
 
 <p>
-  Software Engineering graduate from <strong>North University of China</strong>, building infrastructure for AI coding agents and studying reliable LLM evaluation.<br />
-  Maintainer of <a href="https://github.com/rullerzhou-afk/clawd-on-desk">Clawd on Desk</a>, creator of <a href="https://github.com/YOIMIYA66/relaypass">relaypass</a>, and former LLM evaluation intern at <strong>BAAI</strong>.
+  Software Engineering graduate from <strong>North University of China</strong>, building AI agent infrastructure and LLM evaluations.<br />
+  Maintainer of <strong>Clawd on Desk</strong>, creator of <strong>relaypass</strong>, and former evaluation intern at <strong>BAAI</strong>.
 </p>
 
 <p>
@@ -28,7 +28,7 @@
 
 ## Featured Work
 
-### [Clawd on Desk](https://github.com/rullerzhou-afk/clawd-on-desk) · Maintainer
+### Clawd on Desk · Maintainer
 
 <div align="center">
 
@@ -62,9 +62,9 @@
 - **Native Windows Process Ancestry & Backoff Hardening** ([PR #1440](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1440) · [PR #1438](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1438) · [PR #1442](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1442)) — Replaced full-machine WMI process enumeration with a bounded native Win32/NT ancestry walk and budget-keyed failure backoff in the Windows hook snapshot path.
 - **Unified Settings System & Recap Performance** ([PR #968](https://github.com/rullerzhou-afk/clawd-on-desk/pull/968) · [PR #1036](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1036) · [PR #1256](https://github.com/rullerzhou-afk/clawd-on-desk/pull/1256)) — Unified form, tab, and segmented controls across settings views and landed a 5-layer lossless optimization for the annual Recap subpage.
 
-### [relaypass](https://github.com/YOIMIYA66/relaypass) · Creator
+### relaypass · Creator
 
-Vendor-neutral multi-CLI delegation, bidirectional session handoff, and mechanical safety gates for **11 official coding CLIs** (`claude`, `codex`, `copilot`, `cursor`, `gemini`, `qoder`, and more) — pure Python 3.11+ standard library with zero external dependencies ([PyPI](https://pypi.org/project/relaypass/) · [Acceptance Benchmarks](https://github.com/YOIMIYA66/relaypass/blob/main/ACCEPTANCE.md) · [Rollback Guide](https://github.com/YOIMIYA66/relaypass/blob/main/ROLLBACK.md)).
+Vendor-neutral multi-CLI delegation, bidirectional session handoff, and mechanical safety gates for **11 official coding CLIs** (`claude`, `codex`, `copilot`, `cursor`, `gemini`, `qoder`, and more) — pure Python 3.11+ standard library with zero external dependencies ([GitHub](https://github.com/YOIMIYA66/relaypass) · [PyPI](https://pypi.org/project/relaypass/) · [Acceptance Benchmarks](https://github.com/YOIMIYA66/relaypass/blob/main/ACCEPTANCE.md) · [Rollback Guide](https://github.com/YOIMIYA66/relaypass/blob/main/ROLLBACK.md)).
 
 <p align="center">
   <a href="https://github.com/YOIMIYA66/relaypass">
@@ -104,7 +104,7 @@ Vendor-neutral multi-CLI delegation, bidirectional session handoff, and mechanic
 - **Subjective Benchmark Design** — Contributed multidimensional scoring rubrics, protocols, and test cases for subjective LLM evaluation benchmarks.
 
 ### Baidu PaddlePaddle Pilot Group · North University of China
-**Campus Leader & Ecosystem Contributor** &nbsp;·&nbsp; `2023.09 – Present` &nbsp;·&nbsp; [AI Studio Profile](https://aistudio.baidu.com/personalcenter/thirdview/4207625)
+**Campus Leader** (`2023.09 – 2026.06`) & **Ecosystem Contributor** &nbsp;·&nbsp; [AI Studio Profile](https://aistudio.baidu.com/personalcenter/thirdview/4207625)
 
 - Led the campus deep learning community and ran hands-on CV and LLM workshops for hundreds of student developers.
 - Core contributor to Baidu AI Studio's official [`cli-trainer`](https://github.com/liuyunlin/cli-trainer) fine-tuning Skill for local AI IDEs (`Cursor`, `Claude Code`, `Windsurf`).
