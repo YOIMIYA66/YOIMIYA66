@@ -28,12 +28,12 @@ HTTPS_URL_RE = re.compile(r'https://[^\s"\'\)<>]+')
 PR_NUM_RE = re.compile(r"pull/(\d+)")
 DATE_RANGE_RE = re.compile(r"\b\d{4}\.\d{2}\s*[–-]\s*\d{4}\.\d{2}\b")
 STANDING_RE = re.compile(r"\b(\d+)\s*/\s*([\d,]+)\b")
-TOP_PCT_RE = re.compile(r"\bTop\s+(\d+(?:\.\d+)?)%", re.IGNORECASE)
+TOP_PCT_RE = re.compile(r"\bTop\s+(\d+(?:\.\d+)?)[%％]", re.IGNORECASE)
 DATE_CELL_RE = re.compile(r"\|\s*`(\d{4}(?:\.\d{2})?)`\s*\|")
 RELAYPASS_LINK_RE = re.compile(r"\[relaypass\]\(|<a\b[^>]*>\s*relaypass\s*</a>", re.IGNORECASE)
 
 # Structured metric extractors for L2 relational & L3 upstream checks.
-HEADLINE_PR_TOTAL_RE = re.compile(r"\*\*(\d+)\s*(?:merged pull requests|个已合并\s*PR)\*\*", re.IGNORECASE)
+HEADLINE_PR_TOTAL_RE = re.compile(r"(?<!\[)\*\*(\d+)\s*(?:merged pull requests|个已合并\s*PR)\*\*(?!\])", re.IGNORECASE)
 CLAWD_TABLE_PR_RE = re.compile(r"rullerzhou-afk/clawd-on-desk[^\n]*\[\*\*(\d+)\s*(?:merged PRs|个已合并\s*PR)\*\*\]")
 CLITRAINER_TABLE_RE = re.compile(
     r"liuyunlin/cli-trainer[^\n]*\[\*\*(\d+)\s*(?:commits|次提交)\*\*\][^\n]*\[\*\*(\d+)\s*(?:PRs|个\s*PR)\*\*\]"
@@ -42,6 +42,16 @@ SINGLE_PR_ROW_RE = re.compile(r"^\|\s*\[\*\*[^*]+\*\*\][^\n]*\[\*\*PR\s*#\d+\*\*
 MAINTAINER_ALT_RE = re.compile(r'role-maintainer\.svg"[^>]*\balt="[^"]*?(\d+)\s*(?:merged PRs|个已合并\s*PR)', re.IGNORECASE)
 RELAYPASS_CLI_COUNT_RE = re.compile(r"\*\*(\d+)\s*(?:official coding CLIs|款官方编程\s*CLI)\*\*")
 RELAYPASS_MCP_COUNT_RE = re.compile(r"\b(\d+)(?:-tool|\s*工具)\s+stdio\s+MCP\s+server", re.IGNORECASE)
+
+REQUIRED_METRIC_KEYS = (
+    "headline_pr_total",
+    "clawd_prs",
+    "cli_trainer_commits",
+    "cli_trainer_prs",
+    "maintainer_badge_prs",
+    "relaypass_clis",
+    "relaypass_mcp_tools",
+)
 
 # Intentionally localized URLs whose EN/ZH variants differ by language suffix.
 LOCALIZED_URL_PAIRS = {
@@ -410,6 +420,9 @@ def validate_repo(root: Path, extra_forbidden: list[str] | None = None) -> list[
     en_metrics = _extract_metrics(en_text)
     zh_metrics = _extract_metrics(zh_text)
     for label, metrics in (("README.md", en_metrics), ("README.zh-CN.md", zh_metrics)):
+        for key in REQUIRED_METRIC_KEYS:
+            if metrics[key] is None:
+                errors.append(f"Missing required metric '{key}' in {label}")
         if (
             metrics["headline_pr_total"] is not None
             and metrics["clawd_prs"] is not None
@@ -426,17 +439,8 @@ def validate_repo(root: Path, extra_forbidden: list[str] | None = None) -> list[
                     f"Clawd PR count mismatch between table ({metrics['clawd_prs']}) and badge alt ({metrics['maintainer_badge_prs']}) in {label}"
                 )
 
-    for key in (
-        "headline_pr_total",
-        "clawd_prs",
-        "cli_trainer_commits",
-        "cli_trainer_prs",
-        "single_pr_rows",
-        "maintainer_badge_prs",
-        "relaypass_clis",
-        "relaypass_mcp_tools",
-    ):
-        if en_metrics[key] != zh_metrics[key]:
+    for key in (*REQUIRED_METRIC_KEYS, "single_pr_rows"):
+        if en_metrics[key] is not None and zh_metrics[key] is not None and en_metrics[key] != zh_metrics[key]:
             errors.append(f"Metric '{key}' mismatch between EN ({en_metrics[key]}) and ZH ({zh_metrics[key]})")
 
     for path, text in ((en_path, en_text), (zh_path, zh_text)):
@@ -447,11 +451,16 @@ def validate_repo(root: Path, extra_forbidden: list[str] | None = None) -> list[
                 rank = int(standing_m.group(1))
                 total = int(standing_m.group(2).replace(",", ""))
                 stated_pct = float(pct_m.group(1))
-                actual_pct = (rank / total) * 100.0
-                if abs(round(actual_pct, 1) - stated_pct) > 0.1 + 1e-9:
+                if total <= 0 or rank <= 0 or rank > total:
+                    errors.append(
+                        f"Invalid competition standing in {path.name}:{line_no}: {rank}/{total}"
+                    )
+                    continue
+                expected_pct = round((rank / total) * 100.0, 1)
+                if abs(expected_pct - stated_pct) > 1e-9:
                     errors.append(
                         f"Standing percentage mismatch in {path.name}:{line_no}: "
-                        f"{rank}/{total} is {actual_pct:.1f}%, stated Top {stated_pct}%"
+                        f"{rank}/{total} is {expected_pct:.1f}%, stated Top {pct_m.group(1)}%"
                     )
 
     # 5. Typography & link regression guards
@@ -628,6 +637,58 @@ def run_self_test() -> None:
         assert not any("assets/md.svg" in e for e in errs), f"Markdown ref falsely flagged: {errs}"
         assert not any("assets/bare.svg" in e for e in errs), f"Single-quoted bare ref falsely flagged: {errs}"
 
+    # Verify required-metric presence when both EN and ZH fail extraction, plus exact 1-decimal & bounds standing checks.
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        (root / "assets").mkdir()
+        (root / "assets" / "role-maintainer.svg").write_text(
+            '<svg xmlns="http://www.w3.org/2000/svg"></svg>', encoding="utf-8"
+        )
+        (root / "README.md").write_text(
+            '<img src="./assets/role-maintainer.svg" alt="Maintainer · 74 merged PRs" />\n'
+            "**11 official coding CLIs** a 15-tool stdio MCP server\n"
+            "**78** merged pull requests\n"
+            "| [**rullerzhou-afk/clawd-on-desk**](https://example.com) | M | [**74 merged PRs**](https://example.com) |\n"
+            "| [**liuyunlin/cli-trainer**](https://example.com) | C | [**13 commits**](https://example.com) · [**3 PRs**](https://example.com) |\n"
+            "| [**XTLS/Xray-core**](https://example.com) | C | [**PR #1**](https://example.com/pull/1) |\n"
+            "| Exact (`256 / 4,185` · Top 6.1%) | Ok | `2026.06` |\n"
+            "| Tight (`256 / 4,185` · Top 6.0%) | OffLow | `2026.06` |\n"
+            "| ZeroTotal (`10 / 0` · Top 1.0%) | BadZero | `2026.06` |\n"
+            "| ZeroRank (`0 / 100` · Top 0.0%) | BadZeroRank | `2026.06` |\n"
+            "| OverRank (`500 / 100` · Top 500.0%) | BadOver | `2026.06` |\n",
+            encoding="utf-8",
+        )
+        (root / "README.zh-CN.md").write_text(
+            '<img src="./assets/role-maintainer.svg" alt="Maintainer · 74 个已合并 PR" />\n'
+            "**11 款官方编程 CLI** 15 工具 stdio MCP Server\n"
+            "**78** 个已合并 PR\n"
+            "| [**rullerzhou-afk/clawd-on-desk**](https://example.com) | 维护者 | [**74 个已合并 PR**](https://example.com) |\n"
+            "| [**liuyunlin/cli-trainer**](https://example.com) | 核心贡献者 | [**13 次提交**](https://example.com) · [**3 个 PR**](https://example.com) |\n"
+            "| [**XTLS/Xray-core**](https://example.com) | 贡献者 | [**PR #1**](https://example.com/pull/1) |\n"
+            "| 精确（`256 / 4,185` · Top 6.1％） | Ok | `2026.06` |\n"
+            "| 偏高（`256 / 4,185` · Top 6.2％） | OffHigh | `2026.06` |\n"
+            "| 零总数（`10 / 0` · Top 1.0％） | BadZero | `2026.06` |\n"
+            "| 零排名（`0 / 100` · Top 0.0％） | BadZeroRank | `2026.06` |\n"
+            "| 超排名（`500 / 100` · Top 500.0％） | BadOver | `2026.06` |\n",
+            encoding="utf-8",
+        )
+        edge_errs = validate_repo(root)
+        expected_edge = [
+            "Missing required metric 'headline_pr_total' in README.md",
+            "Missing required metric 'headline_pr_total' in README.zh-CN.md",
+            "Standing percentage mismatch in README.md:8: 256/4185 is 6.1%, stated Top 6.0%",
+            "Standing percentage mismatch in README.zh-CN.md:8: 256/4185 is 6.1%, stated Top 6.2%",
+            "Invalid competition standing in README.md:9: 10/0",
+            "Invalid competition standing in README.md:10: 0/100",
+            "Invalid competition standing in README.md:11: 500/100",
+            "Invalid competition standing in README.zh-CN.md:9: 10/0",
+            "Invalid competition standing in README.zh-CN.md:10: 0/100",
+            "Invalid competition standing in README.zh-CN.md:11: 500/100",
+        ]
+        for fragment in expected_edge:
+            assert any(fragment in e for e in edge_errs), f"Edge self-test missed: {fragment}; got {edge_errs}"
+        assert len(edge_errs) == len(expected_edge), f"Unexpected extra errors in edge self-test: {edge_errs}"
+
     _run_http_self_test()
 
 
@@ -663,7 +724,7 @@ def main() -> int:
 
     if args.self_test:
         run_self_test()
-        print("Self-test passed (15 L1/L2 static branches + 5 link-check branches + 4 upstream-drift branches verified).")
+        print("Self-test passed (19 L1/L2 static branches + 5 link-check branches + 4 upstream-drift branches verified).")
         return 0
 
     errors = validate_repo(args.root, extra_forbidden=args.forbid)
